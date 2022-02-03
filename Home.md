@@ -1,0 +1,1 @@
+![Dog of Wisdom](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmarketplace.secondlife.com%2Fp%2FDog-Of-Wisdom-Typer-Dog-Edition%2F7622672&psig=AOvVaw07AVWePtgLliBcwT988A-3&ust=1644011026814000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCLiT-b3A5PUCFQAAAAAdAAAAABAI)
